@@ -1,0 +1,15 @@
+{
+  "name": "hackathon-form-backend",
+  "version": "1.0.0",
+  "description": "Backend for IoT Hackathon registration form",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "body-parser": "^1.20.2",
+    "express": "^4.18.2",
+    "mongodb": "^7.0.0",
+    "mongoose": "^8.0.0"
+  }
+}
